@@ -308,6 +308,26 @@ form .btn2{
     cursor: pointer;
 }
 
+/*----------LockedIn App Store Link----------*/
+ul.description a {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 8px 14px;
+    background: rgba(255, 0, 79, 0.1);
+    border: 1px solid #ff004f;
+    border-radius: 6px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+ul.description a:hover {
+    background: #ff004f;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 0, 79, 0.2);
+}
+
 /*----------css for small screens ---------*/
 nav .fa-solid{
     display: none;
